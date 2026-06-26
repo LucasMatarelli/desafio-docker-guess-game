@@ -26,7 +26,7 @@ Para iniciar todos os serviços automaticamente, é necessário ter o Docker e o
 - Resiliência e Atualizações: Os containers possuem a regra restart: always para reinício automático em caso de falha. Para atualizar a versão de qualquer serviço, basta alterar a tag da imagem no arquivo docker-compose.yml e reiniciar, sem necessidade de alterar o código-fonte original.
 
 ## ✨ Jogo de Adivinhação com Flask (Projeto Original)
-# Este é um simples jogo de adivinhação desenvolvido utilizando o framework Flask. O jogador deve adivinhar uma senha criada aleatoriamente, e o sistema fornecerá feedback sobre o número de letras corretas e suas respectivas posições.
+Este é um simples jogo de adivinhação desenvolvido utilizando o framework Flask. O jogador deve adivinhar uma senha criada aleatoriamente, e o sistema fornecerá feedback sobre o número de letras corretas e suas respectivas posições.
 
 # Funcionalidades
 Criação de um novo jogo com uma senha fornecida pelo usuário.
